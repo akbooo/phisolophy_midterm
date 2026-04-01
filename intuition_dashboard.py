@@ -157,7 +157,7 @@ section[data-testid="stSidebar"] .stRadio label {{
 @st.cache_data
 def load_data():
     df = pd.read_csv(
-        "responce.csv"
+        "response.csv"
     )
     df.columns = [
         "Timestamp", "Gender", "TrustIntuition", "StressChoice",
